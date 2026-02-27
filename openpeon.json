@@ -1,0 +1,59 @@
+{
+  "cesp_version": "1.0",
+  "name": "peon-argie",
+  "display_name": "Peon Argie",
+  "version": "1.0.0",
+  "description": "Argentinian sound pack",
+  "author": {
+    "name": "nicoecheza",
+    "github": "https://github.com/nicoecheza"
+  },
+  "license": "CC-BY-NC-4.0",
+  "language": "es",
+  "categories": {
+    "session.start": {
+      "sounds": [
+        {
+          "file": "sounds/feli-ano-nuevo-chino.mp3",
+          "label": "Feli año nuevo chino"
+        },
+        {
+          "file": "sounds/este-cara-de-verga.mp3",
+          "label": "Este cara de verga"
+        }
+      ]
+    },
+    "task.complete": {
+      "sounds": [
+        {
+          "file": "sounds/chetos-estos-pibes.mp3",
+          "label": "Chetos estos pibes"
+        },
+        {
+          "file": "sounds/fuego-tiene.mp3",
+          "label": "Fuego tiene"
+        },
+        {
+          "file": "sounds/tatan-tatan.mp3",
+          "label": "Tatan tatan"
+        }
+      ]
+    },
+    "task.error": {
+      "sounds": [
+        {
+          "file": "sounds/ahi-lo-tenes-al-pelotudo.mp3",
+          "label": "Ahi lo tenes al pelotudo"
+        }
+      ]
+    },
+    "input.required": {
+      "sounds": [
+        {
+          "file": "sounds/fuego-tiene.mp3",
+          "label": "Fuego tiene"
+        }
+      ]
+    }
+  }
+}

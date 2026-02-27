@@ -1,0 +1,41 @@
+{
+  "name": "peon_argie",
+  "display_name": "Peon Argie",
+  "categories": {
+    "greeting": {
+      "sounds": [
+        { "file": "feli-ano-nuevo-chino.mp3", "line": "Feli año nuevo chino" },
+        { "file": "este-cara-de-verga.mp3", "line": "Este cara de verga" }
+      ]
+    },
+    "acknowledge": {
+      "sounds": [
+        { "file": "fuego-tiene.mp3", "line": "Fuego tiene" },
+        { "file": "chetos-estos-pibes.mp3", "line": "Chetos estos pibes" }
+      ]
+    },
+    "complete": {
+      "sounds": [
+        { "file": "chetos-estos-pibes.mp3", "line": "Chetos estos pibes" },
+        { "file": "fuego-tiene.mp3", "line": "Fuego tiene" },
+        { "file": "tatan-tatan.mp3", "line": "Tatan tatan" }
+      ]
+    },
+    "error": {
+      "sounds": [
+        { "file": "ahi-lo-tenes-al-pelotudo.mp3", "line": "Ahi lo tenes al pelotudo" }
+      ]
+    },
+    "permission": {
+      "sounds": [
+        { "file": "fuego-tiene.mp3", "line": "Fuego tiene" }
+      ]
+    },
+    "annoyed": {
+      "sounds": [
+        { "file": "ahi-lo-tenes-al-pelotudo.mp3", "line": "Ahi lo tenes al pelotudo" },
+        { "file": "este-cara-de-verga.mp3", "line": "Este cara de verga" }
+      ]
+    }
+  }
+}
